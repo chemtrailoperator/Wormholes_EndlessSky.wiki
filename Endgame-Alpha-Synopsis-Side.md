@@ -1,0 +1,1 @@
+# Endgame Alpha Side Synopses
