@@ -6,27 +6,32 @@ This wiki includes descriptions and synopses for all of the plugins written by C
 
 ## Story and Content Expansion Plugins
 ### Endgame Alpha
-* [General](Endgame-Alpha-General.md)
-* [Main Synopsis](Endgame-Alpha-Synopsis-Main.md)
-* [Side Plot Synopses](Endgame-Alpha-Synopsis-Side.md)
+* [Home Repo](https://github.com/chemtrailoperator/Endgame-Alpha_EndlessSky/tree/main)
+* [General](Endgame-Alpha-General)
+* [Main Synopsis](Endgame-Alpha-Synopsis-Main)
+* [Side Plot Synopses](Endgame-Alpha-Synopsis-Side)
 
 ### Wormholes
-* [General](Wormholes-General.md)
-* [Synopsis](Wormholes-Synopsis.md)
+* [Home Repo](https://github.com/chemtrailoperator/Wormholes_EndlessSky/tree/main)
+* [General](Wormholes-General)
+* [Synopsis](Wormholes-Synopsis)
 
 ### Hyperhue Studios
-* [General](Hyperhue-Studios-General.md)
-* [Synopsis](Hyperhue-Studios-Synopsis.md)
+* [Home Repo](https://github.com/chemtrailoperator/Hyperhue-Studios_EndlessSky/tree/main)
+* [General](Hyperhue-Studios-General)
+* [Synopsis](Hyperhue-Studios-Synopsis)
 
 ## Mechanics Expansions
 ### More Formations
-* [General](More-Formations-General.md)
-* [Formations List](More-Formations-List.md)
+* [Home Repo](https://github.com/chemtrailoperator/More-Formations_EndlessSky/tree/main)
+* [General](More-Formations-General)
+* [Formations List](More-Formations-List)
 
 ### Asteroid Expansion Pack
-* [General](Asteroid-Expansion-General.md)
+* [Home Repo](https://github.com/chemtrailoperator/Asteroid-Expansion_EndlessSky/tree/main)
+* [General](Asteroid-Expansion-General)
 
 ### Other files in this Wiki
-* [How to Contribute](Production-and-Contribution.md)
-* [Error Reporting](Error-Reporting.md)
-* [Installing Plugins](Installation.md)
+* [How to Contribute](Production-and-Contribution)
+* [Error Reporting](Error-Reporting)
+* [Installing Plugins](Installation)
