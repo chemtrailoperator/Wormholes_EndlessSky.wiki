@@ -1,0 +1,64 @@
+<NotepadPlus>
+    <UserLang name="EndlessSkyDark" ext="txt" udlVersion="2.1">
+        <Settings>
+            <Global caseIgnored="no" allowFoldOfComments="yes" foldCompact="no" forcePureLC="1" decimalSeparator="0" />
+            <Prefix Keywords1="no" Keywords2="no" Keywords3="no" Keywords4="no" Keywords5="no" Keywords6="no" Keywords7="no" Keywords8="no" />
+        </Settings>
+        <KeywordLists>
+            <Keywords name="Comments">00# 01 02 03 04</Keywords>
+            <Keywords name="Numbers, prefix1"></Keywords>
+            <Keywords name="Numbers, prefix2"></Keywords>
+            <Keywords name="Numbers, extras1"></Keywords>
+            <Keywords name="Numbers, extras2"></Keywords>
+            <Keywords name="Numbers, suffix1"></Keywords>
+            <Keywords name="Numbers, suffix2"></Keywords>
+            <Keywords name="Numbers, range"></Keywords>
+            <Keywords name="Operators1">= += -= *= /= &lt;?= &gt;?= ++ --</Keywords>
+            <Keywords name="Operators2">and or has not set clear add remove never</Keywords>
+            <Keywords name="Folders in code1, open"></Keywords>
+            <Keywords name="Folders in code1, middle"></Keywords>
+            <Keywords name="Folders in code1, close"></Keywords>
+            <Keywords name="Folders in code2, open"></Keywords>
+            <Keywords name="Folders in code2, middle"></Keywords>
+            <Keywords name="Folders in code2, close"></Keywords>
+            <Keywords name="Folders in comment, open">\open</Keywords>
+            <Keywords name="Folders in comment, middle">\fold</Keywords>
+            <Keywords name="Folders in comment, close">\close</Keywords>
+            <Keywords name="Keywords1">mission conversation event outfitter shipyard effect galaxy system planet hazard minable news government fleet phrase start substitutions interface message &apos;&quot;message category&quot;&apos; outfit ship</Keywords>
+            <Keywords name="Keywords2">cargo boarding clearance stopover substitutions &apos;to offer&apos; &apos;to complete&apos; &apos;to fail&apos; &apos;to accept&apos;&#x000D;&#x000A;source destination &apos;complete at&apos; &apos;&quot;distance calculation settings&quot;&apos; npc timer &apos;on offer&apos; &apos;on complete&apos; &apos;on accept&apos; &apos;on decline&apos; &apos;on defer&apos; &apos;on fail&apos; &apos;on abort&apos; &apos;on visit&apos; &apos;on stopover&apos; &apos;on waypoint&apos; &apos;on enter&apos; &apos;on daily&apos; &apos;on disabled&apos; dependencies authors tags choice branch action galaxy system government fleet planet news shipyard outfitter substitutions &apos;to sell&apos; location sprite arrival departure ramscoop object &apos;to know&apos; &apos;to land&apos; &apos;to access&apos; port tribute weapon payload portrait &apos;to show&apos; reputation &apos;&quot;penalty for&quot;&apos; &apos;&quot;foreign penalties for&quot;&apos; &apos;&quot;custom penalties for&quot;&apos; enforces &apos;&quot;travel restrictions&quot;&apos; illegals atrocities fighters &apos;&quot;cargo settings&quot;&apos; personality variant word replace account &apos;add account&apos; conversation ship point box label &apos;&quot;wrapped label&quot;&apos; ring bar pointer fill list licenses attributes</Keywords>
+            <Keywords name="Keywords3">accept launch decline flee defer depart die explode landing priority minor non-blocking job invisible</Keywords>
+            <Keywords name="Keywords4">pacifist forbearing timid heroic hunting daring nemesis frugal disables plunders vindictive unconstrained coward appeasing opportunistic merciful ramming surveillance mining harvests swarming secretive unrestricted getaway staying lingering entering waiting launching fleeing derelict uninterested restricted escort target tracked marked mute quiet</Keywords>
+            <Keywords name="Keywords5">&apos;offered&apos; &apos;active&apos; &apos;done&apos; &apos;declined&apos; &apos;failed&apos; &apos;event:&apos; &apos;combat rating&apos; &apos;tribute&apos; &apos;global&apos; &apos;ships:&apos; &apos;total ships&apos; &apos;total ships (all)&apos; &apos;ship model:&apos; &apos;ship model (all):&apos; &apos;flagship model:&apos; &apos;cargo space&apos; &apos;passenger space&apos; &apos;flagship: cargo space&apos; &apos;flagship: passenger space&apos; &apos;cargo space free&apos; &apos;passenger space free&apos; &apos;flagship: cargo space free&apos; &apos;flagship: passenger space free&apos;&#x000D;&#x000A;&apos;flagship crew&apos; &apos;flagship requried crew&apos; &apos;flagship bunks&apos; &apos;flagship planet:&apos; &apos;flagship system:&apos; &apos;flagship landed&apos; &apos;net worth&apos; &apos;credits&apos; &apos;unpaid mortgages&apos; &apos;unpaid fines&apos; &apos;unpaid salaries&apos; &apos;unpaid maintenance&apos; &apos;credit score&apos; &apos;cargo attractiveness&apos; &apos;armament deterrence&apos; &apos;pirate attraction&apos; &apos;day&apos; &apos;month&apos; &apos;year&apos; day month year &apos;weekday:&apos; random &apos;roll:&apos; &apos;name:&apos; &apos;first name:&apos; &apos;last name:&apos; &apos;visited planet:&apos; &apos;visited system:&apos; &apos;outfit:&apos; &apos;oufit (all):&apos; &apos;oufit (installed):&apos; &apos;outfit (all installed):&apos; &apos;outfit (parked):&apos; &apos;outfit (flagship installed):&apos; &apos;outfit (cargo):&apos; &apos;outfit (all cargo):&apos; &apos;outfit (flagship cargo):&apos; &apos;outfit (storage):&apos; &apos;outfit (all storage):&apos; &apos;flagship attribute:&apos; &apos;flagship base attribute:&apos; &apos;ship attribute:&apos; &apos;ship base attribute:&apos; &apos;ship attribute (all):&apos; &apos;ship base attribute (all):&apos; &apos;ship attribute (parked):&apos; &apos;ship base attribute (parked):&apos; &apos;flagship mass&apos; &apos;flagship shields&apos; &apos;flagship hull&apos; &apos;flagship fuel&apos; &apos;flagship bays:&apos; &apos;flagship bays free:&apos; &apos;flagship bays&apos; &apos;flagship bays free&apos; &apos;flagship planet attribute:&apos; &apos;flagship diabled&apos; &apos;days since year start&apos; &apos;days until year end&apos; &apos;days since epoch&apos; &apos;days since start&apos; &apos;hyperjumps to planet:&apos; &apos;hyperjumps to system:&apos; &apos;previous system:&apos; &apos;previous system government:&apos; &apos;entered system by: takeoff&apos; &apos;entered system by: hyperdrive&apos; &apos;entered system by: jump drive&apos; &apos;entered system by: wormhole&apos; &apos;raid chance in system:&apos; &apos;installed plugin:&apos; &apos;person destroyed:&apos; &apos;landing access:&apos; &apos;flagship strength&apos; &apos;player strength&apos; &apos;ally strength&apos; &apos;enemy strength&apos; &apos;government strength:&apos; &apos;ally strength:&apos; &apos;enemy strength:&apos; &apos;gamerule:&apos; &apos;enemy:&apos;</Keywords>
+            <Keywords name="Keywords6">&lt;commodity&gt; &lt;tons&gt; &lt;cargo&gt; &lt;bunks&gt; &lt;passengers&gt; &lt;fare&gt; &lt;origin&gt; &lt;planet&gt; &lt;system&gt; &lt;destination&gt; &lt;stopovers&gt; &apos;&lt;planet stopovers&gt;&apos; &lt;waypoints&gt; &lt;marks&gt; &lt;payment&gt; &lt;fine&gt; &lt;date&gt; &lt;day&gt; &lt;npc&gt; &apos;&lt;npc model&gt;&apos; &lt;first&gt; &lt;last&gt; &lt;ship&gt; &lt;model&gt; &lt;flagship&gt; &apos;&lt;flagship model&gt;&apos;</Keywords>
+            <Keywords name="Keywords7">&apos;job board&apos;</Keywords>
+            <Keywords name="Keywords8"></Keywords>
+            <Keywords name="Delimiters">00` 01 02` 03${ 04&#x0009; 05} 06&quot; 07 08&quot; 09&amp;[ 10 11] 12 13 14 15 16 17 18 19 20 21 22 23</Keywords>
+        </KeywordLists>
+        <Styles>
+            <WordsStyle name="DEFAULT" fgColor="DBDBDB" bgColor="FFFFFF" colorStyle="1" fontName="Courier New" fontStyle="0" fontSize="10" nesting="0" />
+            <WordsStyle name="COMMENTS" fgColor="008040" bgColor="FFFFFF" fontStyle="0" nesting="0" />
+            <WordsStyle name="LINE COMMENTS" fgColor="80FF00" bgColor="FFFFFF" colorStyle="1" fontName="Courier New" fontStyle="0" fontSize="10" nesting="0" />
+            <WordsStyle name="NUMBERS" fgColor="FF8040" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS1" fgColor="0080FF" bgColor="FFFFFF" colorStyle="1" fontName="Courier New" fontStyle="0" fontSize="10" nesting="0" />
+            <WordsStyle name="KEYWORDS2" fgColor="00FFFF" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS3" fgColor="FFFF80" bgColor="FFFFFF" colorStyle="1" fontName="Courier New" fontStyle="0" fontSize="10" nesting="0" />
+            <WordsStyle name="KEYWORDS4" fgColor="FFFF00" bgColor="FFFFFF" colorStyle="1" fontName="Courier New" fontStyle="0" fontSize="10" nesting="0" />
+            <WordsStyle name="KEYWORDS5" fgColor="00FFFF" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS6" fgColor="FF0000" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS7" fgColor="FFFF00" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="0" />
+            <WordsStyle name="KEYWORDS8" fgColor="000000" bgColor="FFFFFF" fontStyle="0" nesting="0" />
+            <WordsStyle name="OPERATORS" fgColor="00FFFF" bgColor="FFFFFF" colorStyle="1" fontName="Courier New" fontStyle="4" fontSize="10" nesting="0" />
+            <WordsStyle name="FOLDER IN CODE1" fgColor="000000" bgColor="FFFFFF" fontStyle="0" nesting="0" />
+            <WordsStyle name="FOLDER IN CODE2" fgColor="000000" bgColor="FFFFFF" fontStyle="0" nesting="0" />
+            <WordsStyle name="FOLDER IN COMMENT" fgColor="00FF40" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS1" fgColor="FFFFFF" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="16809994" />
+            <WordsStyle name="DELIMITERS2" fgColor="FF0000" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS3" fgColor="FFFFFF" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="114688" />
+            <WordsStyle name="DELIMITERS4" fgColor="FF0000" bgColor="FFFFFF" colorStyle="1" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS5" fgColor="000000" bgColor="FFFFFF" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS6" fgColor="000000" bgColor="FFFFFF" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS7" fgColor="000000" bgColor="FFFFFF" fontStyle="0" nesting="0" />
+            <WordsStyle name="DELIMITERS8" fgColor="000000" bgColor="FFFFFF" fontStyle="0" nesting="0" />
+        </Styles>
+    </UserLang>
+</NotepadPlus>
