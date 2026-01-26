@@ -11,5 +11,5 @@ Given the amount of trial and error testing that I use to code these plugins, I 
 
 ### UDL
 
-I use a Notepad++ User Defined Language to streamline my coding process a little. It is available [here]{EndlessSkyDark_.xml}.
+I use a Notepad++ User Defined Language to streamline my coding process a little. It is available [here](EndlessSkyDark.xml).
 I hope it streamlines yours a little as well. I am changing the doctrine of it soon to be more function than level based.
